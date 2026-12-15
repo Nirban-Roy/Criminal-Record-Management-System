@@ -25,6 +25,7 @@ A web application where different officials manage cases and records according t
 ## 🔄 How it works
 
 ```mermaid
+%%{init: {"layout": "dagre"}}%%
 flowchart LR
     A(["Role-based users"]):::input --> B["Express server"]:::process
     B <--> C[("judge_dashboard.db")]:::data
